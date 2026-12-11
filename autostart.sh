@@ -10,6 +10,11 @@ if command -v mako >/dev/null && ! pgrep -x mako >/dev/null; then
     mako &
 fi
 
+# 2.5. панель
+if command -v waybar >/dev/null && ! pgrep -x waybar >/dev/null; then
+    waybar &
+fi
+
 # 3. буфер: персистентность + история
 CLIP_PERSIST="$HOME/.cargo/bin/wl-clip-persist"
 if [ -x "$CLIP_PERSIST" ] && ! pgrep -x wl-clip-persist >/dev/null; then
